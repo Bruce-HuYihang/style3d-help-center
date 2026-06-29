@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Style3D Studio 帮助中心</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="nav-history">
+        <button id="histBack" class="hist-btn" title="后退">←</button>
+        <button id="histFwd" class="hist-btn" title="前进">→</button>
+      </div>
+      <a class="brand" href="#" id="homeLink">
+        <span class="brand-mark">S3D</span>
+        <span class="brand-text">Style3D <strong>Studio</strong> 帮助中心</span>
+      </a>
+      <nav class="topnav">
+        <a href="#" class="nav-link active" data-view="home">首页</a>
+        <a href="#" class="nav-link" data-view="categories">功能分类</a>
+        <a href="#" class="nav-link" data-view="guide">向导</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" title="切换主题">🌙</button>
+    </div>
+  </header>
+  <main id="app"></main>
+  <button class="chat-fab" id="chatFab" title="AI 智能助手">
+    <span class="chat-fab-icon">✦</span>
+  </button>
+  <div class="chat-panel" id="chatPanel" hidden>
+    <div class="chat-header">
+      <span>✦ Studio AI 助手</span>
+      <div style="display:flex;gap:6px;">
+        <button id="chatClear" class="chat-header-btn" title="清除对话">🗑️</button>
+        <button id="chatPin" class="chat-pin-btn chat-header-btn" title="固定窗口">📌</button>
+        <button id="chatMinimize" class="chat-header-btn" title="最小化">─</button>
+        <button id="chatClose" class="chat-header-btn">✕</button>
+      </div>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-input-row">
+      <input type="text" id="chatInput" placeholder="描述你遇到的问题…" autocomplete="off" />
+      <button id="chatSend">发送</button>
+    </div>
+    <div class="chat-resize-handle chat-resize-s" data-dir="s"></div>
+    <div class="chat-resize-handle chat-resize-e" data-dir="e"></div>
+    <div class="chat-resize-handle chat-resize-w" data-dir="w"></div>
+    <div class="chat-resize-handle chat-resize-se" data-dir="se"></div>
+    <div class="chat-resize-handle chat-resize-sw" data-dir="sw"></div>
+  </div>
+  <footer class="site-footer">
+    <span>© 凌迪科技 · Style3D Studio 帮助中心原型</span>
+    <span class="footer-note">本页面为交互原型设计稿</span>
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

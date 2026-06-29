@@ -1,0 +1,12 @@
+# 图片资源（295MB，不适合 Git 托管）
+images/
+
+# 环境变量（含 API Key）
+.env
+
+# 启动脚本（含 API Key）
+start.bat
+start.command
+
+# macOS
+.DS_Store
